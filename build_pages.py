@@ -1,11 +1,11 @@
 import os
 from datetime import datetime
 
-DOMAIN = "https://blacklabelcare.netlify.app"
+DOMAIN = "https://blacklabel-care.netlify.app"
 BRAND = "블랙라벨"
 PHONE_DISPLAY = "0507-1280-3199"
 PHONE_TEL = "050712803199"
-TODAY = datetime.now().strftime("%Y-%m-%dT12:00:00+09:00")
+TODAY = datetime.now().strftime("%Y-%m-%dT13:00:00+09:00")
 
 # 강서구 주요 지역 리스트 (슬러그, 한글명, 서브지역표기, 영문표기)
 AREAS = [
@@ -54,7 +54,6 @@ def build_area_pages():
     for idx, (slug, ko_name, sub_region, en_name) in enumerate(AREAS):
         os.makedirs(slug, exist_ok=True)
         
-        # 요청하신 타이틀 & 메타 디스크립션 형식 적용
         title_str = f"{ko_name} 출장비용 마사지 | {sub_region}에서 고르는 가격확인"
         desc_str = f"{ko_name} 출장비용확인 마사지. 24시간 활력회복 챙기고 비용확인까지 해요."
         
